@@ -22,3 +22,7 @@ plugins:
 
 exclude:
   - docs/
+
+# Public site token from Cloudflare Web Analytics > Manage site.
+# Tracking is enabled only in production builds with a non-empty token.
+cloudflare_web_analytics_token: "4ad1a78678ef4e52a27728ffb1f97659"
