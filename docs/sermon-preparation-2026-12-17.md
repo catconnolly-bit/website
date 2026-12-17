@@ -1,6 +1,6 @@
 # Five sermons — December 17, 2026
 
-Status: approved for publication by the user on December 17, 2026. The five approved copies are in `_writings/`; publication verification is in progress. All Saints uses the 8am version. December 20 remains excluded.
+Status: approved and published on December 17, 2026. The five approved copies are live in [the sermon archive](https://catconnolly.com/writings/sermons/). All Saints uses the 8am version. December 20 remains excluded.
 
 This is the next chronological batch after the September 27, 2026 sermon, “Turn and Live”, which was included in the previously approved October 15 batch.
 
@@ -43,3 +43,9 @@ Fresh Google Docs reads before publication confirmed unchanged source revisions 
 The production Jekyll build passed. Local preview configuration additionally excludes the pre-existing untracked `tmp/` directory; website configuration is unchanged. Browser checks passed for all five full sermon texts, emphasis, dates, references, and images; both archives contain each new sermon exactly once in date order (99 sermons and 125 total writings). All ten body-text search checks and twelve desktop/mobile layout checks passed, with no horizontal overflow, missing local resources, or page script errors. The writings landing page features Joy in the Broken City and Freedom Under the King’s Rule. Archive layout and mobile reading/reference/image placement were also visually reviewed. Detailed results and screenshots are retained under `.jekyll-cache/sermon-preparation-2026-12-17/`.
 
 ![The five sermon thumbnail crops](sermon-preparation-2026-12-17-images.jpg)
+
+## Publication
+
+Published in commit `070dd58` via [successful GitHub Pages deployment](https://github.com/catconnolly-bit/website/actions/runs/50117478654). Fresh browser checks against `https://catconnolly.com` passed for all five complete texts, emphasis, displayed dates, reference placement, loaded images, archive counts and order, all ten search checks, and the writings landing-page selections. No missing site resources or page script errors were detected. Live verification results are retained in `.jekyll-cache/sermon-preparation-2026-12-17/live-verification.json`.
+
+The pre-existing user changes in `AGENTS.md` and untracked `tmp/` were preserved and excluded from both publication commits.

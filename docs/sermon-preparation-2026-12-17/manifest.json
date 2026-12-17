@@ -1,5 +1,5 @@
 {
-  "status": "approved by user on 2026-12-17; production build and local browser verification passed; ready to publish",
+  "status": "approved and published on 2026-12-17; production build, local browser checks, GitHub Pages deployment, and live browser verification passed",
   "prepared_on": "2026-12-17",
   "scope": "Next chronological batch after September 27, 2026; excluding Southminster and funeral sermons.",
   "publication_block": "User approved publishing exactly these five sermons, using the 8am version of All Saints and excluding December 20. Original preparation drafts remain unpublished in docs/; approved copies are in _writings/.",
@@ -91,5 +91,11 @@
       "status": "Deferred per user instruction; not included.",
       "date": "2026-12-20"
     }
-  ]
+  ],
+  "publication": {
+    "commit": "070dd58b8728ad50146e165744a2b9fdfce229a8",
+    "deployment_url": "https://github.com/catconnolly-bit/website/actions/runs/50117478654",
+    "archive_url": "https://catconnolly.com/writings/sermons/",
+    "live_verification": "passed for all five sermons, images, archives, ten searches, and featured selections"
+  }
 }
