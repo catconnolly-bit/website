@@ -1,0 +1,66 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "created": "2026-12-17",
+  "shared_settings": {
+    "transparent_background": false,
+    "optimized": {
+      "format": "WebP",
+      "max_dimension": 1600,
+      "quality": 85,
+      "method": 6
+    },
+    "thumbnail": {
+      "width": 600,
+      "height": 556,
+      "quality": 82,
+      "method": 6
+    }
+  },
+  "images": [
+    {
+      "title": "What Do People Say About You?",
+      "slug": "what-do-people-say-about-you",
+      "generated_source": "C:\\Users\\revdl\\.codex\\generated_images\\01a28515-3e5b-7d53-a6c9-ebed97ef43bf\\exec-2760301a-702e-4ad7-a6a5-0b9939e91a7e.png",
+      "original": "assets/images/writings/what-do-people-say-about-you.png",
+      "optimized": "assets/images/optimized/writings/what-do-people-say-about-you.png.webp",
+      "thumbnail": "assets/images/thumbnails/writings/what-do-people-say-about-you.png.webp",
+      "prompt": "Use case: photorealistic-natural\nAsset type: nature photograph for a sermon page and its archive thumbnail on Cat Connolly's website.\nPrimary request: Mature trees reflected clearly in a still woodland pond, a contemplative scene of real trees and their reflections in quiet water. Keep trunks and reflections around the center.\nStyle/medium: realistic fine-detail nature photography, calm and contemplative, matching understated natural photographs on a literary website.\nComposition/framing: landscape 16:9; keep the main subject clear near the central area so a centered nearly square thumbnail crop also works. One continuous photograph.\nLighting/mood: soft natural daylight, believable colors and textures, gentle hopefulness.\nConstraints: no text, lettering, logos, watermarks, borders, collage, people, buildings, or religious symbols. Opaque background."
+    },
+    {
+      "title": "Untameable Holiness",
+      "slug": "untameable-holiness",
+      "generated_source": "C:\\Users\\revdl\\.codex\\generated_images\\01a28515-3e5b-7d53-a6c9-ebed97ef43bf\\exec-91431326-3215-48b3-a701-df07098d7922.png",
+      "original": "assets/images/writings/untameable-holiness.png",
+      "optimized": "assets/images/optimized/writings/untameable-holiness.png.webp",
+      "thumbnail": "assets/images/thumbnails/writings/untameable-holiness.png.webp",
+      "prompt": "Use case: photorealistic-natural\nAsset type: nature photograph for a sermon page and its archive thumbnail on Cat Connolly's website.\nPrimary request: Wild heather growing across a rugged windswept hillside beneath a luminous spacious sky, a landscape of untamed beauty and awe, with heather and a rocky rise in the center.\nStyle/medium: realistic fine-detail nature photography, calm and contemplative, matching understated natural photographs on a literary website.\nComposition/framing: landscape 16:9; keep the main subject clear near the central area so a centered nearly square thumbnail crop also works. One continuous photograph.\nLighting/mood: soft natural daylight, believable colors and textures, gentle hopefulness.\nConstraints: no text, lettering, logos, watermarks, borders, collage, people, buildings, or religious symbols. Opaque background."
+    },
+    {
+      "title": "We Are All Saints",
+      "slug": "we-are-all-saints",
+      "generated_source": "C:\\Users\\revdl\\.codex\\generated_images\\01a28515-3e5b-7d53-a6c9-ebed97ef43bf\\exec-27e53ac2-a82c-496f-8396-eb49e86eb0ee.png",
+      "original": "assets/images/writings/we-are-all-saints.png",
+      "optimized": "assets/images/optimized/writings/we-are-all-saints.png.webp",
+      "thumbnail": "assets/images/thumbnails/writings/we-are-all-saints.png.webp",
+      "prompt": "Use case: photorealistic-natural\nAsset type: nature photograph for a sermon page and its archive thumbnail on Cat Connolly's website.\nPrimary request: A natural variety of fallen autumn leaves lying together on a mossy woodland floor, each leaf distinct yet part of one beautiful shared tapestry, gently lit by natural sunlight. Close nature photography.\nStyle/medium: realistic fine-detail nature photography, calm and contemplative, matching understated natural photographs on a literary website.\nComposition/framing: landscape 16:9; keep the main subject clear near the central area so a centered nearly square thumbnail crop also works. One continuous photograph.\nLighting/mood: soft natural daylight, believable colors and textures, gentle hopefulness.\nConstraints: no text, lettering, logos, watermarks, borders, collage, people, buildings, or religious symbols. Opaque background."
+    },
+    {
+      "title": "Freedom Under the King’s Rule",
+      "slug": "freedom-under-the-kings-rule",
+      "generated_source": "C:\\Users\\revdl\\.codex\\generated_images\\01a28515-3e5b-7d53-a6c9-ebed97ef43bf\\exec-2ea0cef8-b0fc-4cad-98da-5d11ef3380c8.png",
+      "original": "assets/images/writings/freedom-under-the-kings-rule.png",
+      "optimized": "assets/images/optimized/writings/freedom-under-the-kings-rule.png.webp",
+      "thumbnail": "assets/images/thumbnails/writings/freedom-under-the-kings-rule.png.webp",
+      "prompt": "Use case: photorealistic-natural\nAsset type: nature photograph for a sermon page and its archive thumbnail on Cat Connolly's website.\nPrimary request: A broad peaceful valley with a river winding freely between green hills, a natural landscape of abundant life and flourishing. River curves and open hills clearly visible near the center.\nStyle/medium: realistic fine-detail nature photography, calm and contemplative, matching understated natural photographs on a literary website.\nComposition/framing: landscape 16:9; keep the main subject clear near the central area so a centered nearly square thumbnail crop also works. One continuous photograph.\nLighting/mood: soft natural daylight, believable colors and textures, gentle hopefulness.\nConstraints: no text, lettering, logos, watermarks, borders, collage, people, buildings, or religious symbols. Opaque background."
+    },
+    {
+      "title": "Joy in the Broken City",
+      "slug": "joy-in-the-broken-city",
+      "generated_source": "C:\\Users\\revdl\\.codex\\generated_images\\01a28515-3e5b-7d53-a6c9-ebed97ef43bf\\exec-af7ab498-7036-4b4b-b02f-6efa9eb12ca1.png",
+      "original": "assets/images/writings/joy-in-the-broken-city.png",
+      "optimized": "assets/images/optimized/writings/joy-in-the-broken-city.png.webp",
+      "thumbnail": "assets/images/thumbnails/writings/joy-in-the-broken-city.png.webp",
+      "prompt": "Use case: photorealistic-natural\nAsset type: nature photograph for a sermon page and its archive thumbnail on Cat Connolly's website.\nPrimary request: A tiny white winter flower blooming naturally between weathered stones with a few green leaves and soft moss, delicate living hope among cracks in stone. Close nature photography with the small flower near center.\nStyle/medium: realistic fine-detail nature photography, calm and contemplative, matching understated natural photographs on a literary website.\nComposition/framing: landscape 16:9; keep the main subject clear near the central area so a centered nearly square thumbnail crop also works. One continuous photograph.\nLighting/mood: soft natural daylight, believable colors and textures, gentle hopefulness.\nConstraints: no text, lettering, logos, watermarks, borders, collage, people, buildings, or religious symbols. Opaque background."
+    }
+  ]
+}

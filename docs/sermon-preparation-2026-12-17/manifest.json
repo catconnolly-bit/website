@@ -1,0 +1,95 @@
+{
+  "status": "approved by user on 2026-12-17; production build and local browser verification passed; ready to publish",
+  "prepared_on": "2026-12-17",
+  "scope": "Next chronological batch after September 27, 2026; excluding Southminster and funeral sermons.",
+  "publication_block": "User approved publishing exactly these five sermons, using the 8am version of All Saints and excluding December 20. Original preparation drafts remain unpublished in docs/; approved copies are in _writings/.",
+  "images": "Five original nature images prepared with the built-in image generation tool; optimized WebP images and archive thumbnails included. Exact prompts and paths are in docs/sermon-image-prompts-2026-12-17.json.",
+  "sermons": [
+    {
+      "id": "1Uko6UX7ijpgJI9FvcmM1Bh9xQb4putN6Lwz2K_jSJWA",
+      "date": "2026-10-18",
+      "title": "What Do People Say About You?",
+      "slug": "what-do-people-say-about-you",
+      "summary": "Our identity in God’s love, and the faith, hope, and kindness others experience through us.",
+      "variant": "Full sermon",
+      "note": "Previously unfinished at the last batch review; now complete through Amen.",
+      "source_title": "Sermon October 18",
+      "source_url": "https://docs.google.com/document/d/1Uko6UX7ijpgJI9FvcmM1Bh9xQb4putN6Lwz2K_jSJWA/edit?usp=drivesdk",
+      "revision": "AIABs58UEp16AH4U3a5leLeppuhFS8OC6aCTcffnyVHHtDcTkTxH8TkLygWfcK40Uty0-tS3eIO2Y1Y2c_ShjwqYlmwhf9WxPyOpYXrkw4s",
+      "modified": "2026-10-18T00:38:29.329Z",
+      "references": "1 Thessalonians 1:1-10; Matthew 22:15-22",
+      "filename": "post-what-do-people-say-about-you.md",
+      "words": 1312
+    },
+    {
+      "id": "18EVazS6ULmDpzmd2tsW5gTh-hkzNjvkmjaEr2eQef7U",
+      "date": "2026-10-25",
+      "title": "Untameable Holiness",
+      "slug": "untameable-holiness",
+      "summary": "God’s holiness takes shape in love of neighbour, generosity, mercy, and welcome.",
+      "variant": "Full sermon",
+      "note": "Follows naturally from October 18’s reflection on bearing God’s image.",
+      "source_title": "Sermon October 25",
+      "source_url": "https://docs.google.com/document/d/18EVazS6ULmDpzmd2tsW5gTh-hkzNjvkmjaEr2eQef7U/edit?usp=drivesdk",
+      "revision": "AIABs5-0F_nbBpCADthMPoeC2SwohMP-qwdtSxESMJwNyfyteFOFQ2-vmfyOcntocLqJhFjdbvSZ-xjrRVOJewxSlJZX7TTWGk-Wa06ven8",
+      "modified": "2026-10-24T18:38:27.35Z",
+      "references": "Leviticus 19:1-2,15-18;  1 Thessalonians 2:1-8;  Matthew 22:34-46",
+      "filename": "post-untameable-holiness.md",
+      "words": 1106
+    },
+    {
+      "id": "1g9eTcgTQqxW11tDUVgC2Ad5V8rA2f9C7EkQEIS7mnaA",
+      "date": "2026-11-01",
+      "title": "We Are All Saints",
+      "slug": "we-are-all-saints",
+      "summary": "Ordinary, imperfect people grow into holiness together as the family of Christ.",
+      "variant": "8am parish version only",
+      "note": "Use one parish version only. Recommended 8am version avoids the named baptism-candidate dialogue. Exclude the other parish version, the entire Southminster section, and appended prayers.",
+      "source_title": "Sermon Nov 1 We Are All Saints",
+      "source_url": "https://docs.google.com/document/d/1g9eTcgTQqxW11tDUVgC2Ad5V8rA2f9C7EkQEIS7mnaA/edit?usp=drivesdk",
+      "revision": "AIABs58zdU9GaNADJlb3cwLq0p9jCTRWkG9wSfn8uWGSviC-9O8Cux37qir4ATzxZ8s8TKD-orlXj97jXSniQesXRW-0tVSvXfvZJkqK2Eo",
+      "modified": "2026-10-28T13:44:48.44Z",
+      "references": "Revelation 7:9-17;  1 John 3:1-3;  Matthew 5:1-12",
+      "filename": "post-we-are-all-saints.md",
+      "words": 1139
+    },
+    {
+      "id": "1IING_Rb0IRAlrul9RJnjdJmFmuxD7oF8X4fpOYQwqhE",
+      "date": "2026-11-22",
+      "title": "Freedom Under the King’s Rule",
+      "slug": "freedom-under-the-kings-rule",
+      "summary": "Christ’s loving rule frees us to become ourselves and seek our neighbours’ flourishing.",
+      "variant": "Full sermon",
+      "note": "Christ the King sermon.",
+      "source_title": "Sermon Nov 22: Christ the King",
+      "source_url": "https://docs.google.com/document/d/1IING_Rb0IRAlrul9RJnjdJmFmuxD7oF8X4fpOYQwqhE/edit?usp=drivesdk",
+      "revision": "AIABs59xDcKQaANpFzDLiCXAGjfNZrPgumVmhS_EUD9POhCrZjQ2UvjtUrgsItgb_70kM4uXGGqFsk1dFxrQIsAaJByAggo1UKH7A6nloU0",
+      "modified": "2026-11-22T15:46:18.809Z",
+      "references": "Ezekiel 34:11-16, 20-24;  Ephesians 1:15-23;  Matthew 25:31-46",
+      "filename": "post-freedom-under-the-kings-rule.md",
+      "words": 1353
+    },
+    {
+      "id": "1TypMkAh_uYrbLbkw9ob9LyTfbni6Sp-dT9P320ol41c",
+      "date": "2026-12-13",
+      "title": "Joy in the Broken City",
+      "slug": "joy-in-the-broken-city",
+      "summary": "Advent joy grows from God’s faithful presence and a community that carries grief and hope together.",
+      "variant": "Full sermon",
+      "note": "Source heading also includes “3rd Sunday of Advent”; retain that as occasion metadata in this preparation record.",
+      "source_title": "Sermon Dec 13 Advent 3",
+      "source_url": "https://docs.google.com/document/d/1TypMkAh_uYrbLbkw9ob9LyTfbni6Sp-dT9P320ol41c/edit?usp=drivesdk",
+      "revision": "AIABs58-Pk195LCWiFvqshxNVKxf-qpHmWs5q-c3vFw6CfWjUYirVK5TEUv4W8OszpgGwHAgGLjtwLM5f_t4LbIsCs5o76RYbJ3xpuh9nyQ",
+      "modified": "2026-12-13T01:31:48.323Z",
+      "references": "Isaiah 61:1-4, 8-11;  1 Thessalonians 5:16-24;  John 1:6-8,19-28",
+      "filename": "post-joy-in-the-broken-city.md",
+      "words": 1278
+    }
+  ],
+  "held": [
+    {
+      "status": "Deferred per user instruction; not included.",
+      "date": "2026-12-20"
+    }
+  ]
+}
